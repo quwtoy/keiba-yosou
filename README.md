@@ -1,70 +1,113 @@
-# Getting Started with Create React App
+# 🎰 有馬記念 パチスロ予想アプリ
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+パチスロ風の3連単予想アプリケーションです。3つのボタンを押して3連単の組み合わせを決めよう！
 
-## Available Scripts
+## 🚀 機能
 
-In the project directory, you can run:
+- **レース選択機能**: 日付 → 開催場所 → レースの順で選択
+- **柔軟な頭数対応**: 8頭〜16頭まで対応可能
+- **実際の出走馬データ**: 各レースの出走馬情報（枠、馬番、馬名、オッズ）
+- **パチスロ風UI**: 本格的なスロットマシン風のインターフェース
+- **赤い丸いボタン**: 文字なしの本格的なパチスロボタン
+- **3つのボタン操作**: ボタン1、ボタン2、ボタン3を順番に押して予想
+- **3連単組み合わせ**: 1着→2着→3着の順番で3連単を表示
+- **スピンアニメーション**: 馬名が高速で入れ替わるリアルなスロット回転
+- **1列ずつ停止**: ボタンを押すと1列ずつ順番に停止
+- **重複防止**: 既に確定した馬は他の列に表示されない
+- **美しいUI/UXデザイン**: Glassmorphismデザインでモダンな見た目
+- **レスポンシブデザイン**: モバイル・タブレット・デスクトップ対応
 
-### `npm start`
+## 🛠️ 技術スタック
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Frontend**: React 18
+- **Styling**: CSS3 (Glassmorphism デザイン)
+- **Container**: Docker & Docker Compose
+- **Package Manager**: npm
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📦 セットアップ
 
-### `npm test`
+### Dockerを使用した起動（推奨）
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. リポジトリをクローン
+```bash
+git clone <repository-url>
+cd arima-yosou
+```
 
-### `npm run build`
+2. Docker Composeで起動
+```bash
+docker-compose up --build
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. ブラウザでアクセス
+```
+http://localhost:3000
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### ローカル開発環境での起動
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. 依存関係のインストール
+```bash
+npm install
+```
 
-### `npm run eject`
+2. 開発サーバーの起動
+```bash
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🐳 Dockerコマンド
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+# アプリケーションの起動
+docker-compose up
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# バックグラウンドで起動
+docker-compose up -d
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# 停止
+docker-compose down
 
-## Learn More
+# 再ビルド
+docker-compose up --build
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📱 使用方法
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. **アプリケーションにアクセス**: `http://localhost:3000`
+2. **レース選択**: 日付 → 開催場所 → レースの順で選択
+3. **パチスロ予想**: 赤い丸いボタンを順番に押す
+4. **結果確認**: 3連単の組み合わせが表示される
+5. **再挑戦**: リセットボタンで何度でも挑戦可能
 
-### Code Splitting
+### 🎰 パチスロの流れ
+- レースを選択すると該当レースの出走馬がセットされる
+- ボタン1を押して1着を決定（馬名が高速で入れ替わり、停止）
+- ボタン2を押して2着を決定（馬名が高速で入れ替わり、停止）
+- ボタン3を押して3着を決定（馬名が高速で入れ替わり、停止）
+- 3連単の組み合わせを確認
+- リセットで新しい予想に挑戦
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎨 デザイン特徴
 
-### Analyzing the Bundle Size
+- **パチスロ風UI**: 本格的なスロットマシンの見た目と操作感
+- **スピンアニメーション**: リアルなスロット回転エフェクト
+- **Glassmorphism**: 半透明のガラス風デザイン
+- **グラデーション背景**: 美しいグラデーション背景
+- **レスポンシブ**: モバイル・タブレット・デスクトップ対応
+- **アニメーション**: スムーズなホバーエフェクトとパルス効果
+- **視覚的フィードバック**: ボタン押下時の色変化とアニメーション
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🔮 今後の予定
 
-### Making a Progressive Web App
+- [ ] より高度な予想ロジック（過去成績、騎手、調教師データ）
+- [ ] ユーザー認証機能
+- [ ] 予想履歴の保存
+- [ ] 他のユーザーとの予想比較
+- [ ] レース結果との照合機能
+- [ ] オッズのリアルタイム更新
+- [ ] 予想の的中率表示
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📄 ライセンス
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT License

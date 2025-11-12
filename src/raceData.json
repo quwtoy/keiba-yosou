@@ -1,0 +1,158 @@
+{
+  "dates": [
+    {
+      "id": "2024-10-18",
+      "name": "10/18(土)"
+    },
+    {
+      "id": "2024-10-19", 
+      "name": "10/19(日)"
+    }
+  ],
+  "venues": [
+    {
+      "id": "tokyo-6",
+      "dateId": "2024-10-18",
+      "name": "4回東京6日"
+    },
+    {
+      "id": "kyoto-6",
+      "dateId": "2024-10-18", 
+      "name": "3回京都6日"
+    },
+    {
+      "id": "niigata-1",
+      "dateId": "2024-10-18",
+      "name": "4回新潟1日"
+    },
+    {
+      "id": "tokyo-7",
+      "dateId": "2024-10-19",
+      "name": "4回東京7日"
+    },
+    {
+      "id": "kyoto-7",
+      "dateId": "2024-10-19",
+      "name": "3回京都7日"
+    }
+  ],
+  "races": [
+    {
+      "id": "tokyo-6-1",
+      "venueId": "tokyo-6",
+      "name": "1R 2歳未勝利牝［指定］",
+      "horses": [
+        { "id": 1, "gate": 1, "number": 1, "name": "サクラエクスプレス", "odds": 3.2 },
+        { "id": 2, "gate": 1, "number": 2, "name": "フラワーパワー", "odds": 4.8 },
+        { "id": 3, "gate": 2, "number": 3, "name": "スターライト", "odds": 6.5 },
+        { "id": 4, "gate": 2, "number": 4, "name": "ローズガーデン", "odds": 8.1 },
+        { "id": 5, "gate": 3, "number": 5, "name": "ハニービー", "odds": 12.3 },
+        { "id": 6, "gate": 3, "number": 6, "name": "コスモス", "odds": 15.7 },
+        { "id": 7, "gate": 4, "number": 7, "name": "サンシャイン", "odds": 18.9 },
+        { "id": 8, "gate": 4, "number": 8, "name": "ムーンビーム", "odds": 22.4 }
+      ]
+    },
+    {
+      "id": "tokyo-6-2",
+      "venueId": "tokyo-6",
+      "name": "2R 2歳未勝利（混合）［指定］",
+      "horses": [
+        { "id": 1, "gate": 1, "number": 1, "name": "サンダーボルト", "odds": 2.8 },
+        { "id": 2, "gate": 1, "number": 2, "name": "ライトニング", "odds": 4.2 },
+        { "id": 3, "gate": 2, "number": 3, "name": "ストーム", "odds": 5.9 },
+        { "id": 4, "gate": 2, "number": 4, "name": "ウィンド", "odds": 7.3 },
+        { "id": 5, "gate": 3, "number": 5, "name": "ブリザード", "odds": 9.8 },
+        { "id": 6, "gate": 3, "number": 6, "name": "フロスト", "odds": 13.2 },
+        { "id": 7, "gate": 4, "number": 7, "name": "アイス", "odds": 16.7 },
+        { "id": 8, "gate": 4, "number": 8, "name": "スノー", "odds": 20.1 }
+      ]
+    },
+    {
+      "id": "tokyo-6-8",
+      "venueId": "tokyo-6",
+      "name": "8R アイビーステークス",
+      "horses": [
+        { "id": 1, "gate": 1, "number": 1, "name": "ダノンデサイル", "odds": 3.5 },
+        { "id": 2, "gate": 1, "number": 2, "name": "ドウデュース", "odds": 5.2 },
+        { "id": 3, "gate": 2, "number": 3, "name": "アーバンシック", "odds": 8.1 },
+        { "id": 4, "gate": 2, "number": 4, "name": "ブローザホーン", "odds": 12.5 },
+        { "id": 5, "gate": 3, "number": 5, "name": "ベラジオオペラ", "odds": 15.8 },
+        { "id": 6, "gate": 3, "number": 6, "name": "ローシャムパーク", "odds": 18.2 },
+        { "id": 7, "gate": 4, "number": 7, "name": "スターズオンアース", "odds": 22.1 },
+        { "id": 8, "gate": 4, "number": 8, "name": "レガレイラ", "odds": 25.5 },
+        { "id": 9, "gate": 5, "number": 9, "name": "ディープボンド", "odds": 28.8 },
+        { "id": 10, "gate": 5, "number": 10, "name": "プログノーシス", "odds": 32.1 },
+        { "id": 11, "gate": 6, "number": 11, "name": "ジャスティンパレス", "odds": 35.5 },
+        { "id": 12, "gate": 6, "number": 12, "name": "シュトルーヴェ", "odds": 38.8 },
+        { "id": 13, "gate": 7, "number": 13, "name": "スタニングローズ", "odds": 42.1 },
+        { "id": 14, "gate": 7, "number": 14, "name": "ダノンベルーガ", "odds": 45.5 },
+        { "id": 15, "gate": 8, "number": 15, "name": "ハヤヤッコ", "odds": 48.8 },
+        { "id": 16, "gate": 8, "number": 16, "name": "シャフリヤール", "odds": 52.1 }
+      ]
+    },
+    {
+      "id": "tokyo-6-9",
+      "venueId": "tokyo-6",
+      "name": "9R 伊勢佐木ステークス",
+      "horses": [
+        { "id": 1, "gate": 1, "number": 1, "name": "オーシャンブルー", "odds": 2.9 },
+        { "id": 2, "gate": 1, "number": 2, "name": "マリンブルー", "odds": 4.1 },
+        { "id": 3, "gate": 2, "number": 3, "name": "シーガル", "odds": 6.2 },
+        { "id": 4, "gate": 2, "number": 4, "name": "ドルフィン", "odds": 8.7 },
+        { "id": 5, "gate": 3, "number": 5, "name": "ホエール", "odds": 11.4 },
+        { "id": 6, "gate": 3, "number": 6, "name": "シャーク", "odds": 14.8 },
+        { "id": 7, "gate": 4, "number": 7, "name": "フィッシュ", "odds": 18.3 },
+        { "id": 8, "gate": 4, "number": 8, "name": "クラブ", "odds": 21.9 }
+      ]
+    },
+    {
+      "id": "tokyo-6-10",
+      "venueId": "tokyo-6",
+      "name": "10R 富士ステークス",
+      "horses": [
+        { "id": 1, "gate": 1, "number": 1, "name": "フジサン", "odds": 3.1 },
+        { "id": 2, "gate": 1, "number": 2, "name": "ヤマト", "odds": 4.6 },
+        { "id": 3, "gate": 2, "number": 3, "name": "サクラ", "odds": 6.8 },
+        { "id": 4, "gate": 2, "number": 4, "name": "ウメ", "odds": 9.2 },
+        { "id": 5, "gate": 3, "number": 5, "name": "モモ", "odds": 12.7 },
+        { "id": 6, "gate": 3, "number": 6, "name": "カキ", "odds": 16.1 },
+        { "id": 7, "gate": 4, "number": 7, "name": "ナシ", "odds": 19.8 },
+        { "id": 8, "gate": 4, "number": 8, "name": "ブドウ", "odds": 23.4 },
+        { "id": 9, "gate": 5, "number": 9, "name": "リンゴ", "odds": 27.9 },
+        { "id": 10, "gate": 5, "number": 10, "name": "ミカン", "odds": 31.2 },
+        { "id": 11, "gate": 6, "number": 11, "name": "バナナ", "odds": 35.6 },
+        { "id": 12, "gate": 6, "number": 12, "name": "イチゴ", "odds": 39.8 }
+      ]
+    },
+    {
+      "id": "kyoto-6-1",
+      "venueId": "kyoto-6",
+      "name": "1R 京都2歳新馬",
+      "horses": [
+        { "id": 1, "gate": 1, "number": 1, "name": "キョウト", "odds": 2.7 },
+        { "id": 2, "gate": 1, "number": 2, "name": "ミヤコ", "odds": 4.3 },
+        { "id": 3, "gate": 2, "number": 3, "name": "ヘイアン", "odds": 6.1 },
+        { "id": 4, "gate": 2, "number": 4, "name": "カンム", "odds": 8.9 },
+        { "id": 5, "gate": 3, "number": 5, "name": "テンジ", "odds": 11.6 },
+        { "id": 6, "gate": 3, "number": 6, "name": "ショウガ", "odds": 15.2 },
+        { "id": 7, "gate": 4, "number": 7, "name": "ミズ", "odds": 18.7 },
+        { "id": 8, "gate": 4, "number": 8, "name": "ヤマ", "odds": 22.3 }
+      ]
+    },
+    {
+      "id": "niigata-1-1",
+      "venueId": "niigata-1",
+      "name": "1R 新潟2歳新馬",
+      "horses": [
+        { "id": 1, "gate": 1, "number": 1, "name": "ニイガタ", "odds": 3.0 },
+        { "id": 2, "gate": 1, "number": 2, "name": "コメ", "odds": 4.5 },
+        { "id": 3, "gate": 2, "number": 3, "name": "サケ", "odds": 6.7 },
+        { "id": 4, "gate": 2, "number": 4, "name": "ウナギ", "odds": 9.4 },
+        { "id": 5, "gate": 3, "number": 5, "name": "サバ", "odds": 12.8 },
+        { "id": 6, "gate": 3, "number": 6, "name": "マグロ", "odds": 16.5 },
+        { "id": 7, "gate": 4, "number": 7, "name": "タイ", "odds": 20.1 },
+        { "id": 8, "gate": 4, "number": 8, "name": "ヒラメ", "odds": 24.7 }
+      ]
+    }
+  ]
+}
